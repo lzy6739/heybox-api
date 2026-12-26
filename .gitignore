@@ -1,0 +1,19 @@
+# Auth tokens & local sessions (NEVER commit)
+.heybox_session.json
+*.session.json
+
+# Local config
+heybox-api.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/

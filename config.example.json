@@ -1,0 +1,6 @@
+{
+  "session_file": ".heybox_session.json",
+  "proxy": "",
+  "min_interval": 0.5,
+  "timeout": 15.0
+}

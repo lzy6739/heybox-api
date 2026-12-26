@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "heybox-api"
+version = "0.2.0"
+description = "Read-only XiaoHeiHe (Heybox) API client with offline web hkey signing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "lzy6739" }]
+keywords = ["xiaoheihe", "heybox", "api", "hkey", "cli"]
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+heybox-api = "heybox_api:main"
+
+[tool.setuptools]
+py-modules = ["heybox_api"]
+packages = ["heybox_lib"]
+
+[project.urls]
+Homepage = "https://github.com/lzy6739/heybox-api"
